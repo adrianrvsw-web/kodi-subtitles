@@ -1,0 +1,17 @@
+# Secrets & local config
+.env
+*.env
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+
+# Media & subtitle files
+*.mkv
+*.mp4
+*.avi
+*.mov
+*.srt
+*.wav
+*.bin
